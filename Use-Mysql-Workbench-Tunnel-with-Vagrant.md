@@ -21,4 +21,4 @@
 After that, make sure your vagrant box is up and running, then you should be able to simply connect to the DB!
 
 
-![GitHub Logo](http://www.bentedder.com/images/mysql-vagrant-settings.jpg)
+![GitHub Logo](https://raw.githubusercontent.com/wiki/rafaelmilanibarbosa/knowedge/images/mysql-vagrant-settings.jpg)
