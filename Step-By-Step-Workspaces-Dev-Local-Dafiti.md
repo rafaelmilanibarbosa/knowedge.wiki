@@ -1,7 +1,7 @@
 1. Clone docker repoitory
 `git clone git@bitbucket.org:dafiti/docker-dafiti.git`
 
-2. Remove `extra-hosts` block at `docker-compose.yml` file
+2. Remove [extra-hosts] block at `docker-compose.yml` file
 
 ```
 extra_hosts:
