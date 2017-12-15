@@ -13,3 +13,5 @@ extra_hosts:
 3. Run Instalation build into `docker-dafiti/` folder
 
 ```./env.sh install```
+
+4. Run `composer install` into `alice/` and `bob/` folders
