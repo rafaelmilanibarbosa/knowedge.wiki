@@ -15,3 +15,6 @@ extra_hosts:
 ```./env.sh install```
 
 4. Run `composer install` into `alice/` and `bob/` folders
+
+5. Deploy e Install Gulp
+```./env.sh gulp install && ./env.sh gulp deploy```
