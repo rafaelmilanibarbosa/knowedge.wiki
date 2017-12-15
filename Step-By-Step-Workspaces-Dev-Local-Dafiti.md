@@ -18,3 +18,8 @@ extra_hosts:
 
 5. Deploy e Install Gulp
 ```./env.sh gulp install && ./env.sh gulp deploy```
+
+6. Drop and create database `bob_brazil` from `dafiti_database` container. Import Database Bob and Freight again
+```
+tar -xzOf /path/to/file.tar.gz | mysql -uroot -proot --host=127.0.0.1 bob_brazil
+```
