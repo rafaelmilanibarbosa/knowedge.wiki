@@ -8,5 +8,5 @@ extra_hosts:
         - bob-bulbasaur.kanui.net.br:bob-bulbasaur.kanui.net.br
         - bob.tricae.com.br:bob.tricae.com.br
 ``` 
-* Run this command into `docker-dafiti/`
-`./env.sh install`
+* Run Instalation build into `docker-dafiti/` folder
+```./env.sh install```
